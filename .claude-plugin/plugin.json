@@ -1,0 +1,32 @@
+{
+  "name": "ryze-search-console",
+  "displayName": "Google Search Console by Ryze AI",
+  "version": "1.0.0",
+  "description": "Finds what holds back your clicks from Google: traffic drops, pages that are not indexed, low click rates, and pages that compete for the same query. Works from live Search Console data through Ryze AI or from files you export. It reads first and suggests fixes. The only change it offers is submitting a sitemap, and it asks for your approval before it does.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-search-console",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-search-console",
+  "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
+  "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
+  "supportUrl": "https://help.get-ryze.ai/",
+  "documentationUrl": "https://github.com/Ryze-AI-Adgent/ryze-search-console#readme",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "google-search-console",
+    "gsc",
+    "indexing",
+    "organic-traffic",
+    "keyword-cannibalization"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "ryze": {
+      "type": "http",
+      "url": "https://tools.get-ryze.ai/mcp"
+    }
+  }
+}
