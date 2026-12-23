@@ -1,6 +1,6 @@
 ---
 name: search-console-quick-wins
-description: 'Finds queries in Search Console that already get many impressions but few clicks for their position, and queries just below the top results, then suggests new titles, descriptions and content fixes with estimated extra clicks. Use when asked "which queries can get more clicks", "low CTR pages in Search Console", "what titles should I rewrite" or "striking distance keywords". For falling clicks use search-console-traffic-drop.'
+description: 'SEO quick wins with Ryze AI: find low CTR pages and striking distance keywords in Google Search Console, and get new titles, meta descriptions and content fixes. Use when asked "which queries can get more clicks", "low CTR pages in Search Console", "what titles should I rewrite" or "striking distance keywords". For falling clicks use search-console-traffic-drop.'
 ---
 
 # Search Console quick wins
