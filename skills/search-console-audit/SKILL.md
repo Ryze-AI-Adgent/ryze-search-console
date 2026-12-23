@@ -1,6 +1,6 @@
 ---
 name: search-console-audit
-description: 'Google Search Console audit (GSC audit) with Ryze AI: check organic clicks, pages that vanished from Google, sitemap errors, brand share, low CTR and split queries, ranked by clicks. Use when asked "audit my Search Console", "what does Search Console say about my site", "check my Search Console property" or "what should I fix first in GSC". If clicks fell sharply, use search-console-traffic-drop. Not a site crawl and not keyword research.'
+description: 'Google Search Console report (GSC audit): shows organic clicks, pages that disappeared from results, sitemap errors, brand share, low CTR and split queries, ranked by clicks. Use when asked "audit my Search Console", "what does Search Console say about my site", "check my Search Console property" or "what should I fix first in GSC". If clicks fell sharply, use search-console-traffic-drop. Not a site crawl and not keyword research.'
 ---
 
 # Search Console audit

@@ -1,6 +1,6 @@
 ---
 name: search-console-indexing-check
-description: 'Google indexing check with Ryze AI: find out why pages are not indexed, with URL Inspection and sitemap status from Google Search Console, and what to fix or leave alone. Can submit or resubmit a sitemap after a clear yes. Use when asked "why is my page not indexed", "crawled, currently not indexed", "check my sitemap in Search Console" or "is this URL on Google". For a fall in clicks use search-console-traffic-drop.'
+description: 'Google indexing report: shows which pages are not indexed and the reason given by URL Inspection and sitemap status in Google Search Console, sorted into check, Google''s choice or leave alone. Can submit or resubmit a sitemap after a clear yes. Use when asked "why is my page not indexed", "crawled, currently not indexed", "check my sitemap in Search Console" or "is this URL on Google". For a fall in clicks use search-console-traffic-drop.'
 ---
 
 # Search Console indexing check

@@ -1,6 +1,6 @@
 # Google Search Console by Ryze AI
 
-Ask Claude what Search Console says about your site and get a clear answer: which queries and pages lost clicks, which pages Google left out and why, where a better title could bring more clicks, and which of your pages compete with each other. Every answer names the dates, shows the numbers and ends with a few fixes in order. It works with your live Search Console data or with files you export.
+Ask Claude what Search Console says about your site and get a clear answer: which queries and pages lost clicks, which pages Google left out and why, which pages get few clicks for their position, and which of your pages compete with each other. Every answer names the dates, shows the numbers and ends with a few fixes in order. It works with your live Search Console data or with files you export.
 
 Ryze AI is independent of Google. Google does not make, sponsor or endorse this plugin.
 

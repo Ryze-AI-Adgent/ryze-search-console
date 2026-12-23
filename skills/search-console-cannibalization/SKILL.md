@@ -1,6 +1,6 @@
 ---
 name: search-console-cannibalization
-description: 'Keyword cannibalization check with Ryze AI: find Google Search Console queries where two or more pages of your site compete, and choose a canonical, redirect, merge or internal links. Use when asked "which of my pages compete with each other", "check keyword cannibalization", "two pages rank for the same query" or "Google shows the wrong page". For titles and click rate use search-console-quick-wins.'
+description: 'Keyword cannibalization report: shows Google Search Console queries where two or more pages of your site appear, and lists options such as a canonical, redirect, merge or internal links. Use when asked "which of my pages compete with each other", "check keyword cannibalization", "two pages rank for the same query" or "Google shows the wrong page". For titles and click rate use search-console-quick-wins.'
 ---
 
 # Search Console cannibalization

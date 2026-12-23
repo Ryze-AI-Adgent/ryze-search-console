@@ -1,6 +1,6 @@
 ---
 name: search-console-traffic-drop
-description: 'Organic traffic drop analysis with Ryze AI: find when Google clicks fell, which queries and pages lost traffic and the possible cause, with Search Console and Google Analytics data. Use when asked "why did my organic traffic drop", "my Google clicks are down", "which pages lost traffic" or "did an update hit my site". For missing pages without a drop use search-console-indexing-check.'
+description: 'Organic traffic change report: shows when Google clicks fell, which queries and pages lost clicks and possible causes, from Search Console and Google Analytics data. Use when asked "why did my organic traffic drop", "my Google clicks are down", "which pages lost traffic" or "did an update hit my site". For missing pages without a drop use search-console-indexing-check.'
 ---
 
 # Search Console traffic drop

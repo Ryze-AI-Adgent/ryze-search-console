@@ -1,8 +1,8 @@
 {
   "name": "ryze-search-console",
   "displayName": "Google Search Console by Ryze AI",
-  "version": "1.0.3",
-  "description": "Google Search Console (GSC) plugin for Claude by Ryze AI. Run a Search Console SEO audit, check Google indexing and sitemaps, explain an organic traffic drop, find quick wins such as low CTR pages and keywords close to page one, and find keyword cannibalization. The Ryze AI Google Search Console MCP reads live clicks, impressions, CTR, average position and URL inspection, or you can upload exports. Ryze AI submits a sitemap only after you approve it. Live data needs a Ryze AI account.",
+  "version": "1.0.4",
+  "description": "Google Search Console (GSC) reporting from your own property. Reads clicks, impressions, CTR, average position, sitemaps and URL Inspection results, and shows indexing status, changes in organic traffic, pages with low CTR and queries where several of your pages appear (keyword cannibalization). Works with live Search Console data through the Ryze AI MCP connector or with your exports. Submitting a sitemap needs your approval.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
