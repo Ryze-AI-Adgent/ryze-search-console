@@ -1,13 +1,13 @@
 {
   "name": "ryze-search-console",
   "displayName": "Google Search Console by Ryze AI",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Google Search Console (GSC) reporting from your own property. Reads clicks, impressions, CTR, average position, sitemaps and URL Inspection results, and shows indexing status, changes in organic traffic, pages with low CTR and queries where several of your pages appear (keyword cannibalization). Works with live Search Console data through the Ryze AI MCP connector or with your exports. Submitting a sitemap needs your approval.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
   },
-  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-search-console",
+  "homepage": "https://www.get-ryze.ai/?utm_source=plugin_directory&utm_medium=plugin&utm_campaign=ryze-search-console",
   "repository": "https://github.com/Ryze-AI-Adgent/ryze-search-console",
   "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
   "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
